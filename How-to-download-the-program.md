@@ -9,3 +9,7 @@ Click the green <kbd> Clone or Download </kbd> button and then <kbd> Download ZI
 (You can place it in any location and rename it however you like — just adjust the commands in the next section accordingly.)
 
 if you don't yet have Python on your computer, you can download it from [python.org](https://python.org)
+
+***
+
+Now to run the program, see [How to run the program](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Tutorial-on-how-to-run-the-program)
