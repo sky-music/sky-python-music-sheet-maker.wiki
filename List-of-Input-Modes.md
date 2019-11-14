@@ -6,12 +6,6 @@ The program is capable of accepting these notations:
 * do re mi fa so la ti do
 * Jianpu (1 2 3 4 5 6 7, followed by + or - for octaves)
 
-# Sky ABC1-5 notation
-
-
-```text
-Type line: B3 B4 B5
-```
 
 # Western Scale
 
