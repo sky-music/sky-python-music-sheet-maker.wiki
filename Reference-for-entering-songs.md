@@ -45,11 +45,9 @@ e-a-d-g-c
 
 ![colored note example |267x202, 50%](https://sky.bloomexperiment.com/uploads/default/original/1X/1e80b7d6d7be3978bf7ba58a4b7b2439a777a89f.png) 
 
-## New lines
 - Press <kbd>Enter ↲ </kbd> for a new line. 
 
-## To end the program
-Pressing Enter on a blank line will end the program.
+- Pressing Enter on a blank line will end the program.
 
 # Sky ABC1-5 notation
 
