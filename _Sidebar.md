@@ -10,6 +10,8 @@
 
 [List of notations](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/List-of-Input-Modes)
 
-[Keyboard mode](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Keyboard-mode---Input-Modes)
+[Computer Keyboard](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Computer-Keyboard)
 
 [Sky ABC1-5 notation](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Sky-ABC1-5-notation)
+
+[Western Notation](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Western-Notation)
