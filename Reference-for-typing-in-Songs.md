@@ -7,7 +7,9 @@ The program is capable of accepting these notations:
 * Jianpu (1 2 3 4 5 6 7, followed by + or - for octaves)
 
 
-# Reference
+# QWERT ASDFG ZXCVB mode
+
+The program will adjust to `AZERT QSDFG WXCVB` if the language of your OS is `fr` or `be`.
 
 - Use spaces between icons.
 
@@ -15,22 +17,9 @@ The program is capable of accepting these notations:
 Type line: d f g
 ```
 
-
-```text
-Type line: B3 B4 B5
-```
-
-
-```text
-Type line: C5 D5 E5
-```
-
-```text
-Type line: 1+ 2+ 3+
-```
-
-
 ![single notes example|690x179, 50%](https://sky.bloomexperiment.com/uploads/default/original/1X/54edd3ae95211f506835eed1b66a6a963ba04a8c.png) 
+
+## Chords
 
 - Type letters next to each other for chords.
 
@@ -41,6 +30,8 @@ Type line: adg
 
 ![chord examples|300x500, 50%](https://sky.bloomexperiment.com/uploads/default/original/1X/f59dea80479ed0496f799150d01a598de6401b95.png) 
 
+## Blank icons
+
 - Use `.` for blank icons.
 
 ```text
@@ -50,7 +41,7 @@ Type line: f f f . g g g .
 
 ![Mary Had A Little Lamb example|690x173](https://sky.bloomexperiment.com/uploads/default/optimized/1X/70fd16c9e78f6727bfeecf7854c80a7110fc6723_2_690x173.png) 
 
-- Use `-` for coloured notes.
+## Quavers/triplets/coloured notes
 
 ```
 e-a-d-g-c
@@ -58,4 +49,31 @@ e-a-d-g-c
 
 ![colored note example |267x202, 50%](https://sky.bloomexperiment.com/uploads/default/original/1X/1e80b7d6d7be3978bf7ba58a4b7b2439a777a89f.png) 
 
-- Press <kbd>Enter ↲ </kbd> for a new line. Pressing Enter on a blank line will end the program.
+## New lines
+- Press <kbd>Enter ↲ </kbd> for a new line. 
+
+## To end the program
+Pressing Enter on a blank line will end the program.
+
+# Sky ABC1-5 notation
+
+
+```text
+Type line: B3 B4 B5
+```
+
+# Western Scale
+
+```text
+Type line: C5 D5 E5
+```
+
+# Do Re Mi
+
+
+
+# Jianpu
+
+```text
+Type line: 1+ 2+ 3+
+```
