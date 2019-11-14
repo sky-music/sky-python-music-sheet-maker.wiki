@@ -1,5 +1,9 @@
 # QWERT ASDFG ZXCVB mode
 
+## Notes
+
+QWERT ASDFG ZXCVB
+
 The program will adjust to `AZERT QSDFG WXCVB` if the language of your OS is `fr` or `be`.
 
 - Use spaces between icons.
