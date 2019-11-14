@@ -2,6 +2,8 @@
 
 Click the green <kbd> Clone or Download </kbd> button and then <kbd> Download ZIP </kbd>.
 
+![how to download zip](https://raw.githubusercontent.com/sky-music/sky-python-music-sheet-maker/master/images/how-to-download-zip.png)
+
 2. Unzip the folder and save it to your Desktop. Rename the folder to `sky-python-music-sheet-maker`. 
 
 (You can place it in any location and rename it however you like — just adjust the commands in the next section accordingly.)
