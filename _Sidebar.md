@@ -15,3 +15,5 @@
 [Sky ABC1-5 notation](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Sky-ABC1-5-notation)
 
 [Western Notation](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Western-Notation)
+
+[Jianpu Notation](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Jianpu-notation)
