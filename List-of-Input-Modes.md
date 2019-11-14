@@ -6,15 +6,6 @@ The program is capable of accepting these notations:
 * Jianpu notation (1 2 3 4 5 6 7, followed by + or - for octaves)
 
 
-# Western Scale
-
-```text
-Type line: C5 D5 E5
-```
-
-# Do Re Mi
-
-
 
 # Jianpu
 
