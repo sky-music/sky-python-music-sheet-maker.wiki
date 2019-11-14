@@ -1,5 +1,3 @@
-# How to download
-
 1. Go to the GitHub page: https://github.com/sky-music/sky-python-music-sheet-maker
 
 Click the green <kbd> Clone or Download </kbd> button and then <kbd> Download ZIP </kbd>.
