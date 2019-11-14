@@ -19,8 +19,6 @@ Type line: d f g
 
 ![single notes example|690x179, 50%](https://sky.bloomexperiment.com/uploads/default/original/1X/54edd3ae95211f506835eed1b66a6a963ba04a8c.png) 
 
-## Chords
-
 - Type letters next to each other for chords.
 
 ```text
@@ -29,8 +27,6 @@ Type line: adg
 ```
 
 ![chord examples|300x500, 50%](https://sky.bloomexperiment.com/uploads/default/original/1X/f59dea80479ed0496f799150d01a598de6401b95.png) 
-
-## Blank icons
 
 - Use `.` for blank icons.
 
@@ -41,7 +37,7 @@ Type line: f f f . g g g .
 
 ![Mary Had A Little Lamb example|690x173](https://sky.bloomexperiment.com/uploads/default/optimized/1X/70fd16c9e78f6727bfeecf7854c80a7110fc6723_2_690x173.png) 
 
-## Quavers/triplets/coloured notes
+- Use - for coloured notes.
 
 ```
 e-a-d-g-c
