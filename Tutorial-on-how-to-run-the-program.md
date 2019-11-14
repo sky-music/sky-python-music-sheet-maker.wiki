@@ -8,12 +8,6 @@
 cd Desktop/sky-python-music-sheet-maker/python
 ```
 
-Notes for troubleshooting:
-
-This `cd` (change directory) command is to change your current folder to the Python folder inside `sky-python-music-sheet-maker`. Replace the filepath with where the Python folder is located on your computer if your folder structure turns out to be different.
-
-This folder will have files called `main.py`,  `instrument.py`, `modes.py`, `notes.py` `parser.py`,  `render.py`. You can type `ls -la` to check the contents of the current folder.
-
 3. Type this command to run the program:
 
   - **Windows:** 
