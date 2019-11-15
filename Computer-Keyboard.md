@@ -45,8 +45,8 @@ e-a-d-g-c
 - Type `#` before a line for a comment.
 
 ```
-# I'll rise like the break of dawn
-
+# The snow glows white on the mountain tonight
+d ga g g g g rdg f d d
 ```
 
 - Press Enter on a blank line to end the program.
