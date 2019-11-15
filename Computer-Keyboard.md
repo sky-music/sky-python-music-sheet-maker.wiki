@@ -42,4 +42,11 @@ e-a-d-g-c
 
 - Press <kbd>Enter ↲ </kbd> for a new line. 
 
+- Type `#` before a line for a comment.
+
+```
+# I'll rise like the break of dawn
+
+```
+
 - Press Enter on a blank line to end the program.
