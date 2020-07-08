@@ -7,6 +7,12 @@
 
 [Invite a Discord bot to your server](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Invite-a-Discord-bot-to-your-server)
 
+# Dev
+
+[Algorithms for converting Western notes into Sky piano](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Algorithms-for-converting-Western-notes-into-Sky-piano)
+
+[Music Sheet Maker branches](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Music-Sheet-Maker-GitHub-branches)
+
 # Notation Reference
 
 [List of notations](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/List-of-Notations)
