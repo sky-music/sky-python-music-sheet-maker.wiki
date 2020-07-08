@@ -1,0 +1,1 @@
+[Design Spec for Music Sheet icons - Documentation - Sky: Children of the Light Fan Forum.pdf](https://github.com/sky-music/sky-python-music-sheet-maker/files/4888169/Design.Spec.for.Music.Sheet.icons.-.Documentation.-.Sky.Children.of.the.Light.Fan.Forum.pdf)
