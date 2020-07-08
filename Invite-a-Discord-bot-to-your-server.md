@@ -6,3 +6,4 @@ You can then invite your bot to your server by:
 - select which privileges you want to give (read messages, post messages etc.)
 - click on the link to invite it to your server
 
+![image](https://user-images.githubusercontent.com/22441348/86868578-5654df00-c118-11ea-8239-9a25363b68fa.png)
