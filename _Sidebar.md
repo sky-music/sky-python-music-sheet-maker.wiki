@@ -15,9 +15,12 @@
 
 [Music Sheet Maker branches](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Music-Sheet-Maker-GitHub-branches)
 
+
 # Notation Reference
 
 [Summary of valid note names](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Summary-of-valid-note-names)
+
+[Summary of output modes](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Summary-of-output-modes)
 
 [Computer Keyboard](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Computer-Keyboard)
 
