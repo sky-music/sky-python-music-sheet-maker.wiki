@@ -21,11 +21,5 @@
 [Summary of valid note names](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Summary-of-valid-note-names)
 
 [Summary of output modes](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Summary-of-output-modes)
-
-[Computer Keyboard](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Computer-Keyboard)
-
-[Sky ABC1-5 notation](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Sky-ABC1-5-notation)
-
 [Western Notation](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Western-Notation)
 
-[Jianpu Notation](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Jianpu-notation)
