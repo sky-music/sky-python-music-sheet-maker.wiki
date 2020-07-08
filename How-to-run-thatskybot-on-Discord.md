@@ -13,7 +13,7 @@ https://discordapp.com/channels/621746949485232154/621746950458572801/6616404556
 * Right click and **copy ID of the `#logs` channel**, and store it somewhere.
 
 Then invite it to your server:
-https://sky.bloomexperiment.com/t/invite-a-discord-bot-to-your-server/765?u=cactusflower
+https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Invite-a-Discord-bot-to-your-server
 
 # Set up the database
 
