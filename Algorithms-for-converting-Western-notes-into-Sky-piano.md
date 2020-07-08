@@ -49,4 +49,4 @@ self.SEMITONE_INTERVAL_TO_MAJOR_SCALE_INTERVAL_DICT = {
 
 https://github.com/sky-music/sky-python-music-sheet-maker/blob/687566fe1cbe5deb272615966f4427b6bad8e825/src/skymusic/parsers/noteparsers/noteparser.py
 
-https://sky.bloomexperiment.com/t/playing-in-keys-other-than-c-initial-planning/180
+[Playing in keys other than C - initial planning - Feedback - Sky: Children of the Light Fan Forum.pdf](https://github.com/sky-music/sky-music.github.io/files/4888149/Playing.in.keys.other.than.C.-.initial.planning.-.Feedback.-.Sky.Children.of.the.Light.Fan.Forum.pdf)
