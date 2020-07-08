@@ -17,7 +17,7 @@
 
 # Notation Reference
 
-[List of notations](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/List-of-Notations)
+[Summary of valid note names](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Summary-of-valid-note-names)
 
 [Computer Keyboard](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Computer-Keyboard)
 
