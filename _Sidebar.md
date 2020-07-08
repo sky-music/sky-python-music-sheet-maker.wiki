@@ -9,6 +9,8 @@
 
 # Dev
 
+[Design Spec for Music Sheet icons](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Design-Spec-for-Music-Sheet-icons)
+
 [Algorithms for converting Western notes into Sky piano](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Algorithms-for-converting-Western-notes-into-Sky-piano)
 
 [Music Sheet Maker branches](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Music-Sheet-Maker-GitHub-branches)
