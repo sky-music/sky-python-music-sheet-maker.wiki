@@ -6,6 +6,12 @@
 
 [How to run the program](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Tutorial-on-how-to-run-the-program)
 
+# Discord bot
+
+[How to run thatskybot on Discord](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/How-to-run-thatskybot-on-Discord)
+
+[Invite a Discord bot to your server](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/Invite-a-Discord-bot-to-your-server)
+
 # Notation Reference
 
 [List of notations](https://github.com/sky-music/sky-python-music-sheet-maker/wiki/List-of-Notations)
